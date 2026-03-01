@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotif-Music-Web</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li class="brand"><img src="logo.jpg" alt="Spotify" />Spotify</li>
+        <li>Home</li>
+        <li>About</li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <h1>Best Song for You</h1>
+      <div class="songItemContainer"></div>
+        <div>
+          <div class="songItem">
+            <img src="cover/image - Copy.png" alt="1" />
+            <span class="songName">Star-Boy</span>
+            <span class="songlistplay"
+              ><span class="timestamp"
+                >04:32
+                <i
+                  id="0"
+                  class="fas songItemPlay fa-1x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+        <div>
+          <div class="songItem">
+            <img src="cover/1.jpg.png" alt="1" />
+            <span class="songName">Likhe jo khat Tujhe</span>
+            <span class="songlistplay"
+              ><span class="timestamp"
+                >07:26
+                <i
+                  id="1"
+                  class="fas songItemPlay fa-1x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+        <div>
+          <div class="songItem">
+            <img src="cover/2.jpg.png" alt="1" />
+            <span class="songName">Far away</span>
+            <span class="songlistplay"
+              ><span class="timestamp"
+                >02:46
+                <i
+                  id="2"
+                  class="fas songItemPlay fa-1x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+        <div>
+          <div class="songItem">
+            <img src="cover/3.jpg.png" alt="1" />
+            <span class="songName">Naadaan Parinde</span>
+            <span class="songlistplay"
+              ><span class="timestamp"
+                >01:14
+                <i
+                  id="3"
+                  class="fas songItemPlay fa-1x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+        <div>
+          <div class="songItem">
+            <img src="cover/4.jpg.png" alt="1" />
+            <span class="songName">Mann Mast Magan</span>
+            <span class="songlistplay"
+              ><span class="timestamp"
+                >02:26
+                <i
+                  id="4"
+                  class="fas songItemPlay fa-1x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+        <div>
+          <div class="songItem">
+            <img src="cover/5.jpg.png" alt="1" />
+            <span class="songName">Kahi Ye mann Chaala</span>
+            <span class="songlistplay"
+              ><span class="timestamp"
+                >03:46
+                <i
+                  id="5"
+                  class="fas songItemPlay fa-1x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+        <div>
+          <div class="songItem">
+            <img src="cover/6.jpg.png" alt="1" />
+            <span class="songName">Tu hi hai</span>
+            <span class="songlistplay"
+              ><span class="timestamp"
+                >04:30
+                <i
+                  id="6"
+                  class="fas songItemPlay fa-1x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+        <div>
+          <div class="songItem">
+            <img src="cover/7.jpg.png" alt="1" />
+            <span class="songName">salame ishq</span>
+            <span class="songlistplay"
+              ><span class="timestamp"
+                >04:00
+                <i
+                  id="7"
+                  class="fas songItemPlay fa-1x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+        <div>
+          <div class="songItem">
+            <img src="cover/8.jpg.png" alt="1" />
+            <span class="songName">Bond Bond</span>
+            <span class="songlistplay"
+              ><span class="timestamp"
+                >03:38
+                <i
+                  id="8"
+                  class="fas songItemPlay fa-1x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+        <div>
+          <div class="songItem">
+            <img src="cover/9.jpg.png" alt="1" />
+            <span class="songName">Ashique Banaya</span>
+            <span class="songlistplay"
+              ><span class="timestamp"
+                >06:00
+                <i
+                  id="9"
+                  class="fas songItemPlay fa-1x fa-play-circle"
+                ></i></span
+            ></span>
+          </div>
+        </div>
+      </div>
+      <div class="songlist"></div>
+      <div class="songbanner"></div>
+    </div>
+    <div class="bottom">
+      <input
+        type="range"
+        name="range"
+        id="myprogressbar"
+        min="0"
+        value="0"
+        max="100"
+      />
+      <div class="icon">
+        <i class="fas fa-3x fa-step-backward" id="previous"></i>
+        <i class="fas fa-3x fa-play-circle" id="masterPlay"></i>
+        <i class="fas fa-3x fa-step-forward" id="next"></i>
+      </div>
+      <div class="songInfo">
+        <img src="music.gif" width="40px" height="26" id="gif" />
+        <span id="mastersongName">Star-Boy</span>
+      </div>
+    </div>
+    <script
+      src="https://kit.fontawesome.com/bba37a81f6.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
